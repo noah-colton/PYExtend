@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: pyextend-n14c
+Version: 1.0.0
+Summary: A Python toolkit featuring Musicode and Visualcode
+Author: N14C, Loy
+Requires-Python: >=3.9
