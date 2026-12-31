@@ -1,8 +1,0 @@
-pyproject.toml
-pyex/__init__.py
-pyex/musicode.py
-pyex/visualcode.py
-pyextend_n14c.egg-info/PKG-INFO
-pyextend_n14c.egg-info/SOURCES.txt
-pyextend_n14c.egg-info/dependency_links.txt
-pyextend_n14c.egg-info/top_level.txt
